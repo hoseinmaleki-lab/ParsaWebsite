@@ -7,25 +7,45 @@
   <meta name="description" content="A musician and artist, born and raised in Karaj, Iran.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Schibsted+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/site.css">
   <link rel="icon" href="assets/favicon.svg">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="frame">
-    <a class="mark" href="index.html">parsa ferdowsi</a>
-    <nav aria-label="Primary">
+  <button class="sound" id="sound" type="button" aria-pressed="false">[ sound <span id="sound-state">off</span> ]</button>
+  <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">[ <span class="menu-label">menu</span> ]</button>
+  <div class="menu" id="menu" aria-hidden="true" inert>
+    <button class="menu-blur" type="button" aria-label="Close menu"></button>
+    <nav class="nav" aria-label="Primary">
       <a href="who.html" aria-current="page">who</a>
       <a href="output/index.html">output</a>
       <a href="news.html">news</a>
       <a href="input.html">input</a>
     </nav>
-  </header>
+    <div class="menu-foot">
+      <div>
+        <a href="https://www.instagram.com/parsa_ferdowsi/">instagram</a>
+        <a href="https://www.youtube.com/@parsa.ferdowsi">youtube</a>
+      </div>
+      <div>
+        <a href="https://parsaferdowsi.bandcamp.com/">bandcamp</a>
+        <a href="https://soundcloud.com/parsaferdowsi">soundcloud</a>
+      </div>
+    </div>
+  </div>
+  <noscript>
+    <nav class="noscript-nav" aria-label="Primary">
+      <a href="who.html">who</a>
+      <a href="output/index.html">output</a>
+      <a href="news.html">news</a>
+      <a href="input.html">input</a>
+    </nav>
+  </noscript>
   <main id="main" class="page">
-    <h1>who</h1>
+    <h1 class="sr-only">who</h1>
     <div class="prose">
-      <p class="lead">…a musician and artist — born and raised in Karaj, Iran.</p>
+      <p>…a musician and artist — born and raised in Karaj, Iran.</p>
       <p>The third-person voice is crooked.</p>
       <p>He is me. She is me.</p>
       <blockquote>
@@ -53,18 +73,22 @@
       <blockquote>
         <p>“I want to walk on earth freely.”</p>
       </blockquote>
-      <p class="docs"><a href="https://drive.google.com/file/d/1mN3qQz9xpCHma7UgQWuqf6LkfBX85GJ4/view">bio</a><a href="https://drive.google.com/file/d/1EvWNdrPA1_DLp8Gc7a44SmlGjqJre-SU/view">cv</a></p>
+      <p class="docs"><a href="https://drive.google.com/file/d/1mN3qQz9xpCHma7UgQWuqf6LkfBX85GJ4/view">[ bio ]</a><a href="https://drive.google.com/file/d/1EvWNdrPA1_DLp8Gc7a44SmlGjqJre-SU/view">[ cv ]</a></p>
       <p>Who is this? Who are you talking to?</p>
     </div>
   </main>
   <footer class="colophon">
-    <p>parsa ferdowsi</p>
-    <nav aria-label="Elsewhere">
-      <a href="https://www.instagram.com/parsa_ferdowsi/">Instagram</a>
-      <a href="https://www.youtube.com/@parsa.ferdowsi">YouTube</a>
-      <a href="https://parsaferdowsi.bandcamp.com/">Bandcamp</a>
-      <a href="https://soundcloud.com/parsaferdowsi">SoundCloud</a>
-    </nav>
+    <div class="footer-col">
+      <a href="https://www.instagram.com/parsa_ferdowsi/">instagram</a>
+      <a href="https://www.youtube.com/@parsa.ferdowsi">youtube</a>
+    </div>
+    <div class="footer-col">
+      <a href="https://parsaferdowsi.bandcamp.com/">bandcamp</a>
+      <a href="https://soundcloud.com/parsaferdowsi">soundcloud</a>
+    </div>
+    <a class="top" href="#main">[ back to top ]</a>
   </footer>
+  <iframe class="sound-frame" id="sound-frame" title="LALAEE" allow="autoplay" aria-hidden="true"></iframe>
+  <script src="assets/site.js"></script>
 </body>
 </html>

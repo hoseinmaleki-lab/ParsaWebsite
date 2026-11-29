@@ -7,36 +7,57 @@
   <meta name="description" content="Write to parsaferdowsi@gmail.com.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Schibsted+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/site.css">
   <link rel="icon" href="assets/favicon.svg">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="frame">
-    <a class="mark" href="index.html">parsa ferdowsi</a>
-    <nav aria-label="Primary">
+  <button class="sound" id="sound" type="button" aria-pressed="false">[ sound <span id="sound-state">off</span> ]</button>
+  <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">[ <span class="menu-label">menu</span> ]</button>
+  <div class="menu" id="menu" aria-hidden="true" inert>
+    <button class="menu-blur" type="button" aria-label="Close menu"></button>
+    <nav class="nav" aria-label="Primary">
       <a href="who.html">who</a>
       <a href="output/index.html">output</a>
       <a href="news.html">news</a>
       <a href="input.html" aria-current="page">input</a>
     </nav>
-  </header>
-  <main id="main" class="page">
-    <h1>input</h1>
-    <div class="prose">
-      <p class="lead"><a class="write" href="mailto:parsaferdowsi@gmail.com">parsaferdowsi@gmail.com</a></p>
-      <p>if you are cool, i will give you my number</p>
+    <div class="menu-foot">
+      <div>
+        <a href="https://www.instagram.com/parsa_ferdowsi/">instagram</a>
+        <a href="https://www.youtube.com/@parsa.ferdowsi">youtube</a>
+      </div>
+      <div>
+        <a href="https://parsaferdowsi.bandcamp.com/">bandcamp</a>
+        <a href="https://soundcloud.com/parsaferdowsi">soundcloud</a>
+      </div>
     </div>
+  </div>
+  <noscript>
+    <nav class="noscript-nav" aria-label="Primary">
+      <a href="who.html">who</a>
+      <a href="output/index.html">output</a>
+      <a href="news.html">news</a>
+      <a href="input.html">input</a>
+    </nav>
+  </noscript>
+  <main id="main" class="page">
+    <h1 id="contact-title"><a href="mailto:parsaferdowsi@gmail.com">parsaferdowsi@gmail.com</a></h1>
+    <p>if you are cool, i will give you my number</p>
   </main>
   <footer class="colophon">
-    <p>parsa ferdowsi</p>
-    <nav aria-label="Elsewhere">
-      <a href="https://www.instagram.com/parsa_ferdowsi/">Instagram</a>
-      <a href="https://www.youtube.com/@parsa.ferdowsi">YouTube</a>
-      <a href="https://parsaferdowsi.bandcamp.com/">Bandcamp</a>
-      <a href="https://soundcloud.com/parsaferdowsi">SoundCloud</a>
-    </nav>
+    <div class="footer-col">
+      <a href="https://www.instagram.com/parsa_ferdowsi/">instagram</a>
+      <a href="https://www.youtube.com/@parsa.ferdowsi">youtube</a>
+    </div>
+    <div class="footer-col">
+      <a href="https://parsaferdowsi.bandcamp.com/">bandcamp</a>
+      <a href="https://soundcloud.com/parsaferdowsi">soundcloud</a>
+    </div>
+    <a class="top" href="#main">[ back to top ]</a>
   </footer>
+  <iframe class="sound-frame" id="sound-frame" title="LALAEE" allow="autoplay" aria-hidden="true"></iframe>
+  <script src="assets/site.js"></script>
 </body>
 </html>

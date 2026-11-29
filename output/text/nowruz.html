@@ -7,41 +7,64 @@
   <meta name="description" content="Nowruz 2024 poem-scores.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Schibsted+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../assets/site.css">
   <link rel="icon" href="../../assets/favicon.svg">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="frame">
-    <a class="mark" href="../../index.html">parsa ferdowsi</a>
-    <nav aria-label="Primary">
+  <button class="sound" id="sound" type="button" aria-pressed="false">[ sound <span id="sound-state">off</span> ]</button>
+  <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">[ <span class="menu-label">menu</span> ]</button>
+  <div class="menu" id="menu" aria-hidden="true" inert>
+    <button class="menu-blur" type="button" aria-label="Close menu"></button>
+    <nav class="nav" aria-label="Primary">
       <a href="../../who.html">who</a>
       <a href="../index.html" aria-current="page">output</a>
       <a href="../../news.html">news</a>
       <a href="../../input.html">input</a>
     </nav>
-  </header>
+    <div class="menu-foot">
+      <div>
+        <a href="https://www.instagram.com/parsa_ferdowsi/">instagram</a>
+        <a href="https://www.youtube.com/@parsa.ferdowsi">youtube</a>
+      </div>
+      <div>
+        <a href="https://parsaferdowsi.bandcamp.com/">bandcamp</a>
+        <a href="https://soundcloud.com/parsaferdowsi">soundcloud</a>
+      </div>
+    </div>
+  </div>
+  <noscript>
+    <nav class="noscript-nav" aria-label="Primary">
+      <a href="../../who.html">who</a>
+      <a href="../index.html">output</a>
+      <a href="../../news.html">news</a>
+      <a href="../../input.html">input</a>
+    </nav>
+  </noscript>
   <main id="main" class="page">
     <h1>Nowruz 2024 poem-scores</h1>
     <nav class="sub" aria-label="Output">
       <a href="../composition.html">composition</a>
       <a href="../performance.html">performance</a>
       <a href="../video.html">video</a>
-      <a href="index.html">text</a>
+      <a href="index.html" aria-current="page">text</a>
     </nav>
-    <div class="prose">
-      <p>Fourteen pages, published as images. <a href="https://www.parsaferdowsi.com/output/text/nowruz-2024-poem-scores">Open the poem-scores</a>.</p>
-    </div>
+    <p>Fourteen pages, published as images.</p>
+    <p class="links"><a href="https://www.parsaferdowsi.com/output/text/nowruz-2024-poem-scores">[ open the poem-scores ]</a></p>
   </main>
   <footer class="colophon">
-    <p>parsa ferdowsi</p>
-    <nav aria-label="Elsewhere">
-      <a href="https://www.instagram.com/parsa_ferdowsi/">Instagram</a>
-      <a href="https://www.youtube.com/@parsa.ferdowsi">YouTube</a>
-      <a href="https://parsaferdowsi.bandcamp.com/">Bandcamp</a>
-      <a href="https://soundcloud.com/parsaferdowsi">SoundCloud</a>
-    </nav>
+    <div class="footer-col">
+      <a href="https://www.instagram.com/parsa_ferdowsi/">instagram</a>
+      <a href="https://www.youtube.com/@parsa.ferdowsi">youtube</a>
+    </div>
+    <div class="footer-col">
+      <a href="https://parsaferdowsi.bandcamp.com/">bandcamp</a>
+      <a href="https://soundcloud.com/parsaferdowsi">soundcloud</a>
+    </div>
+    <a class="top" href="#main">[ back to top ]</a>
   </footer>
+  <iframe class="sound-frame" id="sound-frame" title="LALAEE" allow="autoplay" aria-hidden="true"></iframe>
+  <script src="../../assets/site.js"></script>
 </body>
 </html>
